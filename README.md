@@ -1,5 +1,5 @@
-# EML Munich/Tübingen Website
-This is the repo for the landing page of Explainable Machine Learning Munich/Tübingen.
+# EML Munich Website
+This is the repo for the landing page of Explainable Machine Learning Munich.
 
 ## Guidelines
 ### Rules
