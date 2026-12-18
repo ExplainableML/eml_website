@@ -20,6 +20,9 @@ export default function Publications(props) {
       <NavBar></NavBar>
       <div className="pt-24 flex flex-col items-center justify-top min-h-screen py-2">
 
+        {publicationsList.filter((pub) => { return pub.year == 2027 }).length > 0 && <><YearHeadline text="2027"></YearHeadline>
+          <PublicationGrid viewAll={false} publications={publicationsList.filter((pub) => { return pub.year == 2027 })}></PublicationGrid></>}
+
         {publicationsList.filter((pub) => { return pub.year == 2026 }).length > 0 && <><YearHeadline text="2026"></YearHeadline>
           <PublicationGrid viewAll={false} publications={publicationsList.filter((pub) => { return pub.year == 2026 })}></PublicationGrid></>}
 
